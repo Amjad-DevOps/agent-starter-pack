@@ -64,7 +64,8 @@ export default defineConfig({
       { text: 'Remote Templates', link: '/remote-templates/' },
       { text: 'Agents', link: '/agents/overview' },
       { text: 'CLI', link: '/cli' },
-      { text: 'Community', link: '/guide/community-showcase' }
+      { text: 'Community', link: '/guide/community-showcase' },
+      { text: 'Agents CLI', link: 'https://google.github.io/agents-cli/' }
     ],
     sidebar: [
       {
